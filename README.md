@@ -178,16 +178,9 @@ Only the root README and `Java-Projects/README.md` are used as documentation pag
 </div>
 
 
-## Compile and Run a Single Example
+## Java Source and Package Notes
 
-From the repository root, compile a source file and run the generated class:
-
-```bash
-javac Java-Learning/01_Basics/JavaFundamentals.java
-java -cp Java-Learning/01_Basics JavaFundamentals
-```
-
-For programs that declare a package, include the package-aware output directory and use the fully qualified class name. Keep one public class per file, and ensure the public class name matches the filename.
+The compile/run examples above are intended for standalone classes without a package declaration. If a source file declares `package`, compile with an appropriate `-d` output directory and run its fully qualified class name. A public class name must match its `.java` filename.
 
 ## Practice and Validation Checklist
 
